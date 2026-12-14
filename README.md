@@ -137,6 +137,7 @@ My LeetCode solutions
 | [0392-is-subsequence](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/0392-is-subsequence) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2367-number-of-arithmetic-triplets](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/2367-number-of-arithmetic-triplets) |
+| [3983-subsequence-after-one-replacement](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Recursion
 |  |
 | ------- |
@@ -261,6 +262,7 @@ My LeetCode solutions
 | [1844-replace-all-digits-with-characters](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [2409-count-days-spent-together](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/2409-count-days-spent-together) |
 | [3498-reverse-degree-of-a-string](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/3498-reverse-degree-of-a-string) |
+| [3983-subsequence-after-one-replacement](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Simulation
 |  |
 | ------- |
