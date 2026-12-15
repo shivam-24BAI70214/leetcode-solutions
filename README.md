@@ -29,6 +29,7 @@ My LeetCode solutions
 | [0912-sort-an-array](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/0912-sort-an-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [1992-find-all-groups-of-farmland](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2367-number-of-arithmetic-triplets](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/2367-number-of-arithmetic-triplets) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -336,10 +337,12 @@ My LeetCode solutions
 |  |
 | ------- |
 | [0079-word-search](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/0079-word-search) |
+| [1992-find-all-groups-of-farmland](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 ## Matrix
 |  |
 | ------- |
 | [0079-word-search](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/0079-word-search) |
+| [1992-find-all-groups-of-farmland](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -368,4 +371,8 @@ My LeetCode solutions
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/0292-nim-game) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
