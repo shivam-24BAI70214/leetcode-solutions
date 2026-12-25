@@ -66,6 +66,7 @@ My LeetCode solutions
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/0836-rectangle-overlap) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/1401-circle-and-rectangle-overlapping) |
 | [2409-count-days-spent-together](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/2409-count-days-spent-together) |
@@ -298,6 +299,7 @@ My LeetCode solutions
 | [0078-subsets](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/0268-missing-number) |
+| [0672-bulb-switcher-ii](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 ## Backtracking
 |  |
 | ------- |
@@ -354,6 +356,7 @@ My LeetCode solutions
 |  |
 | ------- |
 | [0079-word-search](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/0079-word-search) |
+| [0672-bulb-switcher-ii](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 ## Matrix
 |  |
@@ -392,5 +395,6 @@ My LeetCode solutions
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
