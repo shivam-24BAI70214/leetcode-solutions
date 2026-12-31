@@ -413,4 +413,8 @@ My LeetCode solutions
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
