@@ -130,6 +130,7 @@ My LeetCode solutions
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/0278-first-bad-version) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -417,4 +418,8 @@ My LeetCode solutions
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/shivam-24BAI70214/leetcode-solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
